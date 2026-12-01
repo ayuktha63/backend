@@ -1,0 +1,654 @@
+{
+  "@@locale": "en",
+  "commonCancel": "Cancel",
+  "commonContinue": "Continue",
+  "commonSave": "Save changes",
+  "commonSaved": "Saved",
+  "commonTryAgain": "Try again",
+  "commonLoading": "Loading",
+  "commonGotIt": "Got it",
+  "commonClose": "Close",
+  "commonChange": "Change",
+  "commonEdit": "Edit",
+  "commonRemove": "Remove {item}",
+  "@commonRemove": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "commonBack": "Back",
+  "commonSearch": "Search",
+  "commonFilters": "Filters",
+  "commonClearAll": "Clear all",
+  "commonClearFilters": "Clear filters",
+  "commonShowResults": "Show {count} results",
+  "@commonShowResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonFrom": "From",
+  "commonNotProvided": "Not provided",
+  "commonDash": "—",
+  "tabHome": "Home",
+  "tabBookings": "Bookings",
+  "tabMessages": "Messages",
+  "tabSupport": "Support",
+  "tabProfile": "Profile",
+  "greetingMorning": "Good morning",
+  "greetingAfternoon": "Good afternoon",
+  "greetingEvening": "Good evening",
+  "welcomeGuest": "Welcome to Doctrip",
+  "notifications": "Notifications",
+  "searchPlaceholderHome": "Treatment, hospital or doctor",
+  "searchBadge": "Search",
+  "guestBannerText": "You’re browsing as a guest. Log in to book and pay.",
+  "logIn": "Log in",
+  "heroOverline": "Accredited hospitals in Kerala",
+  "heroTitle": "Specialist care, planned around you",
+  "heroBody": "Hold a slot with a named consultant. Pay only once they confirm.",
+  "findTreatment": "Find treatment",
+  "getStarted": "Get started",
+  "recoverInKerala": "Recover in Kerala",
+  "wellnessTourism": "Wellness & tourism",
+  "keralaCaptionTitle": "Heal where the air is clean",
+  "keralaCaptionBody": "Ayurveda, physiotherapy and quiet recovery stays.",
+  "photoCreditsHome": "Photos: Shixart1985 (CC BY 2.0), Musheer1999 (CC BY-SA 4.0), via Wikimedia Commons.",
+  "deskSheetTitle": "{label} is handled by our travel desk",
+  "@deskSheetTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "deskSheetBody": "Travel, stay and visa are arranged by a Doctrip coordinator once your appointment is confirmed. They are not booked in the app yet.",
+  "messageTravelDesk": "Message the travel desk",
+  "quickActionFindTreatment": "Find Treatment",
+  "quickActionFindHospital": "Find Hospital",
+  "quickActionFindDoctor": "Find Doctor",
+  "quickActionCompareHospitals": "Compare Hospitals",
+  "quickActionBookConsultation": "Book Consultation",
+  "quickActionTravelStay": "Travel & Stay",
+  "quickActionVisaAssistance": "Visa Assistance",
+  "quickActionWellnessTourism": "Wellness & Tourism",
+  "soonBadge": "SOON",
+  "trustAccredited": "NABH & JCI",
+  "trustAccreditedSub": "accredited partners",
+  "trustFixedPrices": "Fixed prices",
+  "trustFixedPricesSub": "stay included",
+  "trustDesk": "24/7 desk",
+  "trustDeskSub": "for international patients",
+  "notificationsTitle": "Notifications",
+  "markAllRead": "Mark all read",
+  "notificationsEmptyTitle": "You’re all caught up",
+  "notificationsEmptyMessage": "Booking updates and replies from the desk appear here.",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "searchPlaceholder": "Search treatment, hospital, doctor...",
+  "recentSearches": "Recent searches",
+  "popularSearches": "Popular searches",
+  "noSearchMatches": "No matches for “{query}”. Try a treatment name, a hospital, or a city.",
+  "@noSearchMatches": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "groupTreatments": "Treatments",
+  "groupHospitals": "Hospitals",
+  "groupDoctors": "Doctors",
+  "showLess": "Show less",
+  "seeAll": "See all",
+  "hospitalsTitle": "Hospitals",
+  "hospitalsLocation": "Kochi, Kerala · {count} results",
+  "@hospitalsLocation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filtersTitle": "Filters",
+  "rating": "Rating",
+  "anyRating": "Any rating",
+  "accreditation": "Accreditation",
+  "removeFromSaved": "Remove from saved",
+  "saveHospital": "Save hospital",
+  "noHospitalsMatch": "No hospitals match",
+  "noHospitalsMatchMessage": "Try a lower rating or remove an accreditation filter.",
+  "showingOnlyMatch": "Showing the only match in Kochi",
+  "showingAllHospitals": "Showing all {count} hospitals in Kochi",
+  "@showingAllHospitals": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ratingReviews": "({count} reviews)",
+  "@ratingReviews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hospitalTitle": "Hospital",
+  "hospitalNotFound": "Hospital not found",
+  "mayHaveBeenRemoved": "It may have been removed.",
+  "tabOverview": "Overview",
+  "tabDoctors": "Doctors",
+  "tabTreatments": "Treatments",
+  "tabFacilities": "Facilities",
+  "tabReviews": "Reviews",
+  "aboutHospital": "About hospital",
+  "readMore": "Read More",
+  "readLess": "Read Less",
+  "estimatedTreatmentCost": "Estimated treatment cost",
+  "includingStayCharges": "Including stay & other charges",
+  "findADoctor": "Find a doctor",
+  "getDirections": "Get directions",
+  "languagesSpoken": "Languages spoken: {languages}",
+  "@languagesSpoken": {
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
+  "facilitiesEmpty": "Facility details for this hospital aren’t listed yet.",
+  "reviewsRating": "{rating} rating",
+  "@reviewsRating": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewsEmpty": "Individual reviews aren’t published yet.",
+  "couldntOpenMaps": "Couldn’t open maps on this device",
+  "doctorProfileTitle": "Doctor profile",
+  "doctorNotFound": "Doctor not found",
+  "share": "Share",
+  "doctorDetailsCopied": "Doctor details copied to share",
+  "aboutDoctor": "About doctor",
+  "specialty": "Specialty",
+  "consultationFee": "Consultation fee",
+  "freeFirstOpinion": "Free for the first medical opinion review",
+  "bookConsultation": "Book consultation",
+  "findTreatmentTitle": "Find treatment",
+  "whatCareNeeded": "What do you need care for?",
+  "browseBySpecialtySub": "Browse by specialty or pick a package. You choose the consultant and slot next.",
+  "searchSpecialtiesTreatments": "Search specialties and treatments",
+  "clearSearch": "Clear search",
+  "couldNotLoadTreatments": "Could not load treatments",
+  "browseBySpecialty": "Browse by specialty",
+  "specialtiesCount": "{count} specialties",
+  "@specialtiesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "specialtiesOfTotal": "{shown} of {total}",
+  "@specialtiesOfTotal": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "noSpecialtyMatches": "No specialty matches that.",
+  "allSpecialties": "All specialties",
+  "allSpecialtiesBody": "These nine specialties cover every department our partner hospitals list today. New ones appear here as hospitals add departments.",
+  "treatmentPackages": "Treatment packages",
+  "fixedPriceStayIncluded": "Fixed price · stay included",
+  "noTreatmentMatches": "Nothing matches “{query}”. Try a specialty like Cardiology, or a treatment name.",
+  "@noTreatmentMatches": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "photoCreditsTreatments": "Photos: Richard Balikian MD (CC BY 4.0), Hilahalumit (CC BY-SA 4.0), Rhoda Baer / NCI (public domain), via Wikimedia Commons.",
+  "myBookings": "My bookings",
+  "tabUpcoming": "Upcoming",
+  "tabCompleted": "Completed",
+  "tabCancelled": "Cancelled",
+  "couldNotLoadBookings": "Could not load bookings",
+  "logInToSeeBookings": "Log in to see your bookings",
+  "bookingsLinkedToAccount": "Bookings are linked to your account so the hospital can reach you.",
+  "nothingHereYet": "Nothing here yet",
+  "noBookingsInList": "You haven’t made any bookings in this list.",
+  "exploreTreatments": "Explore treatments",
+  "confirmAppointment": "Confirm appointment",
+  "statusConfirmed": "Confirmed",
+  "statusCancelled": "Cancelled",
+  "statusEscalated": "Escalated",
+  "statusReadyToConfirm": "Ready to confirm",
+  "statusDoctorSecured": "Doctor secured",
+  "statusInCoordination": "In coordination",
+  "statusRequested": "Requested",
+  "bookingDetailTitle": "Booking detail",
+  "bookingNotFound": "Booking not found",
+  "bookingNotFoundMessage": "It may have been removed. Your current bookings are listed under Bookings.",
+  "goToBookings": "Go to bookings",
+  "sectionTreatment": "Treatment",
+  "sectionHospital": "Hospital",
+  "sectionDoctor": "Doctor",
+  "sectionSchedule": "Schedule",
+  "sectionPatient": "Patient",
+  "consultationOf": "{department} consultation",
+  "@consultationOf": {
+    "placeholders": {
+      "department": {
+        "type": "String"
+      }
+    }
+  },
+  "ageValue": "Age {age}",
+  "@ageValue": {
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "countryNotGiven": "Country not given",
+  "confirmedBannerTitle": "Confirmed",
+  "confirmedBannerBody": "Bring your reports and passport. The hospital desk will call you a day before.",
+  "viewStatusLog": "View status & coordination log",
+  "bookingStatusTitle": "Booking status",
+  "bookingReference": "Booking reference",
+  "statusUpdates": "Status updates",
+  "noUpdatesYet": "No updates yet — check back soon.",
+  "noteSlaBreached": "Note",
+  "noteSlaBreachedValue": "Taking longer than usual — a coordinator has been notified.",
+  "appointmentCancelledTitle": "Appointment cancelled",
+  "appointmentCancelledBody": "This request was cancelled.",
+  "escalatedTitle": "Escalated to our team",
+  "escalatedBody": "No consultant could be matched automatically. A Doctrip coordinator is now handling this request.",
+  "cancelBookingRequest": "Cancel booking request",
+  "viewBooking": "View booking",
+  "startNewBooking": "Start a new booking",
+  "couldNotConfirmAppointment": "Could not confirm this appointment. Try again.",
+  "cancelThisAppointment": "Cancel this appointment?",
+  "cancelThisAppointmentBody": "{hospital} will release your request. This can’t be undone.",
+  "@cancelThisAppointmentBody": {
+    "placeholders": {
+      "hospital": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelAppointment": "Cancel appointment",
+  "keepAppointment": "Keep appointment",
+  "chooseADoctor": "Choose a doctor",
+  "stepOfN": "Step {step} of {total} · {context}",
+  "@stepOfN": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "context": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingAtHospital": "Booking at {hospital}",
+  "@bookingAtHospital": {
+    "placeholders": {
+      "hospital": {
+        "type": "String"
+      }
+    }
+  },
+  "anySpecialtyConsultation": "Any specialty · consultation",
+  "departmentConsultation": "{department} · consultation",
+  "@departmentConsultation": {
+    "placeholders": {
+      "department": {
+        "type": "String"
+      }
+    }
+  },
+  "onlyMatchingConsultants": "Only consultants who take this department’s cases are listed. Pick one to see their open slots.",
+  "allWithCount": "All ({count})",
+  "@allWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "consultantsInDepartment": "{count} in {department}",
+  "@consultantsInDepartment": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "department": {
+        "type": "String"
+      }
+    }
+  },
+  "consultantsCount": "{count} consultants",
+  "@consultantsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sortTopRated": "Top rated",
+  "sortMostExperienced": "Most experienced",
+  "noConsultantsInSpecialty": "No consultants in {department} yet",
+  "@noConsultantsInSpecialty": {
+    "placeholders": {
+      "department": {
+        "type": "String"
+      }
+    }
+  },
+  "thisSpecialty": "this specialty",
+  "noConsultantsListedMessage": "{hospital} has not listed anyone for this specialty. Widen the search or pick another hospital.",
+  "@noConsultantsListedMessage": {
+    "placeholders": {
+      "hospital": {
+        "type": "String"
+      }
+    }
+  },
+  "showAllDepartments": "Show all departments",
+  "nextPickSlot": "Next, pick a slot from {doctor}’s list.",
+  "@nextPickSlot": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      }
+    }
+  },
+  "selectConsultantToContinue": "Select a consultant to continue.",
+  "pickATime": "Pick a time",
+  "consultantToBeAssigned": "Consultant to be assigned",
+  "couldNotLoadSlots": "Could not load slots",
+  "noOpenSlots": "No open slots right now",
+  "noOpenSlotsMessage": "{doctor} has not published any upcoming availability. Try another consultant.",
+  "@noOpenSlotsMessage": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      }
+    }
+  },
+  "thisConsultant": "This consultant",
+  "chooseAnotherConsultant": "Choose another consultant",
+  "realPublishedSlots": "These are the consultant’s real published slots — pick one to continue.",
+  "consultationType": "Consultation type",
+  "inPerson": "In-Person",
+  "atHospital": "At Hospital",
+  "videoConsultation": "Video Consultation",
+  "online": "Online",
+  "comingSoon": "Coming soon",
+  "videoComingSoonTitle": "Video consultation is coming soon",
+  "videoComingSoonBody": "Video consultations are part of our next release. The option stays visible so you know it’s on the way, but it can’t be selected yet.",
+  "selected": "Selected",
+  "chooseConsultantFirst": "Choose a consultant first.",
+  "chooseSlotToContinue": "Choose an available slot to continue.",
+  "videoNotAvailableChooseInPerson": "Video consultation isn’t available yet — choose In-Person.",
+  "detailsAndDocuments": "Details & documents",
+  "sharedOnlyWith": "Shared only with {hospital}, and only for this booking.",
+  "@sharedOnlyWith": {
+    "placeholders": {
+      "hospital": {
+        "type": "String"
+      }
+    }
+  },
+  "patientDetails": "Patient details",
+  "fullName": "Full name",
+  "asPrintedOnPassport": "As printed on the passport",
+  "age": "Age",
+  "gender": "Gender",
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "genderOther": "Other",
+  "countryOfResidence": "Country of residence",
+  "passportNumber": "Passport number",
+  "additionalDetails": "Additional details",
+  "additionalDetailsHint": "Symptoms, previous treatment, mobility needs — anything the consultant should read first.",
+  "additionalDetailsPlaceholder": "Increasing pain over 14 months. Travelling with one companion.",
+  "documents": "Documents",
+  "fileCount": "{count, plural, one {1 file} other {{count} files}}",
+  "@fileCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uploadAReport": "Upload a report",
+  "uploadReportDialogTitle": "Upload a report",
+  "fileSizeOverLimit": "{files} {isAre} over 10 MB",
+  "@fileSizeOverLimit": {
+    "placeholders": {
+      "files": {
+        "type": "String"
+      },
+      "isAre": {
+        "type": "String"
+      }
+    }
+  },
+  "couldntOpenFiles": "Couldn’t open files: {reason}",
+  "@couldntOpenFiles": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadHint": "PDF, JPG or PNG up to 10 MB each. Scans and reports help the consultant answer faster.",
+  "continueToReview": "Continue to review",
+  "bookingSummary": "Booking summary",
+  "priceDetails": "Price details",
+  "subtotal": "Subtotal",
+  "taxesAndFees": "Taxes and platform fee",
+  "totalAmount": "Total amount",
+  "ageAndGender": "Age and gender",
+  "country": "Country",
+  "passport": "Passport",
+  "notesEmpty": "Nothing added.",
+  "noReportsAttached": "No reports attached.",
+  "nothingChargedYetNote": "Nothing is charged yet. We send this request to the hospital first — you finalise and pay once the appointment day is confirmed.",
+  "confirmDetailsCorrect": "I confirm the details above are correct.",
+  "noCardChargedNow": "No card is charged now — you pay once the hospital confirms the day.",
+  "tickConfirmationAbove": "Tick the confirmation above to send this request.",
+  "confirmBooking": "Confirm booking",
+  "tickConfirmationToSend": "Tick the confirmation to send this request.",
+  "chooseSlotBeforeSending": "Choose a slot before sending the request.",
+  "createYourAccount": "Create your account",
+  "welcomeBack": "Welcome back",
+  "oneAccountSubtitle": "One account for the app and the website",
+  "logInToContinueSubtitle": "Log in to continue your care journey",
+  "bookingNeedsAccount": "Booking needs an account so the hospital can hold your slot and receive your reports. {detail}",
+  "@bookingNeedsAccount": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorSlotSaved": "{doctor} on {when} is saved.",
+  "@doctorSlotSaved": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      },
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "choicesAreSaved": "Your choices are saved.",
+  "signIn": "Sign in",
+  "signUp": "Sign up",
+  "orContinueWith": "or continue with",
+  "continueAsGuest": "Continue as guest",
+  "google": "Google",
+  "apple": "Apple",
+  "googleUnavailable": "Google sign-in is not available in this build",
+  "appleUnavailable": "Sign in with Apple is not available in this build",
+  "emailOrMobile": "Email or mobile",
+  "emailOrMobilePlaceholder": "you@example.com",
+  "password": "Password",
+  "yourPasswordPlaceholder": "Your password",
+  "showOrHidePassword": "Show or hide password",
+  "forgotPassword": "Forgot password?",
+  "logInWithOtp": "Log in with a one-time code",
+  "resetPasswordTitle": "Reset your password",
+  "resetPasswordBody": "We’ll send a one-time code to your email or mobile. Once you’re in, you can set a new password from Profile.",
+  "sendMeACode": "Send me a code",
+  "email": "Email",
+  "mobile": "Mobile",
+  "createAccount": "Create account",
+  "agreeToTerms": "I agree to the ",
+  "termsOfService": "Terms of Service",
+  "and": "and",
+  "privacyPolicy": "Privacy Policy",
+  "pwStrengthWeak": "Weak",
+  "pwStrengthFair": "Fair",
+  "pwStrengthStrong": "Strong",
+  "enterEmailOrMobileForCode": "Enter your email or mobile to get a code.",
+  "getStartedOnboarding": "Get Started",
+  "alreadyHaveAccount": "I already have an account",
+  "onboardingLocation": "Kochi · Kerala, India",
+  "onboardingTitlePrefix": "Your journey to ",
+  "onboardingTitleHighlight": "world-class care",
+  "onboardingBody": "Healthcare, travel, stay and care — planned around one confirmed appointment.",
+  "badgeAccredited": "NABH & JCI accredited",
+  "badgeNoPayment": "No payment until confirmed",
+  "verifyMobile": "Verify your mobile",
+  "enterLoginCode": "Enter your login code",
+  "codeSentTo": "We sent a 6-digit code to ",
+  "resendCodeIn": "Resend code in {seconds}s",
+  "@resendCodeIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "resendCode": "Didn’t get it? Resend code",
+  "verifyAndContinue": "Verify and continue",
+  "devBuildOtpHint": "Dev build: check the backend console/log output for the OTP.",
+  "newCodeSentTo": "We sent a new code to {target}",
+  "@newCodeSentTo": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "enterSixDigitCode": "Enter the 6-digit code we sent you.",
+  "codeExpired": "This code has expired. Please start again.",
+  "supportTitle": "Doctrip Support",
+  "onlineRepliesInMinutes": "Online · replies in minutes",
+  "moreOptions": "More options",
+  "conversationOptionsTitle": "Conversation options",
+  "conversationOptionsBody": "Clearing removes the messages from this device. Your coordinator keeps a copy of anything about your bookings.",
+  "clearConversation": "Clear conversation",
+  "howCanWeHelp": "How can we help you?",
+  "teamAvailable247": "Our team is available 24/7",
+  "typeAMessage": "Type a message...",
+  "sendMessage": "Send message",
+  "attachAFile": "Attach a file",
+  "profileTitle": "Profile",
+  "guest": "Guest",
+  "notSignedIn": "Not signed in",
+  "logInOrSignUp": "Log in or sign up",
+  "editProfile": "Edit profile",
+  "personalInformation": "Personal information",
+  "medicalProfile": "Medical profile",
+  "savedDocuments": "Saved documents",
+  "savedHospitalsAndDoctors": "Saved hospitals & doctors",
+  "paymentHistory": "Payment history",
+  "downloadInvoices": "Download invoices",
+  "currency": "Currency",
+  "helpCentre": "Help centre",
+  "contactUs": "Contact us",
+  "accountSection": "Account",
+  "bookingsSection": "Bookings",
+  "preferencesSection": "Preferences",
+  "supportSection": "Support",
+  "language": "Language",
+  "chooseLanguage": "Choose language",
+  "logOut": "Log out",
+  "deleteAccount": "Delete account",
+  "deleteAccountTitle": "Delete your account?",
+  "deleteAccountBody": "Your profile is removed from this device and you are signed out. Bookings already sent to hospitals stay with them.",
+  "keepMyAccount": "Keep my account",
+  "comingSoonSheetBody": "This section is on its way in an upcoming update. Doctrip Support can help with it in the meantime.",
+  "savedHospitalsTitle": "Saved hospitals",
+  "savedHospitalsEmpty": "Tap the heart on a hospital to keep it here.",
+  "mobileValue": "+91 {mobile}",
+  "@mobileValue": {
+    "placeholders": {
+      "mobile": {
+        "type": "String"
+      }
+    }
+  },
+  "enterNameAndValidEmail": "Enter your name and a valid email address.",
+  "popularHeartBypass": "Heart bypass surgery",
+  "popularIvf": "IVF treatment",
+  "popularHospitalsKochi": "Hospitals in Kochi",
+  "popularAyurveda": "Ayurveda wellness packages",
+  "languagesSpokenHeading": "Languages spoken",
+  "stepOf": "Step {step} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "consultationLabel": "Consultation",
+  "featureComingSoonTitle": "{label} is coming soon",
+  "featureComingSoonBody": "{label} is part of our next release. The screen is designed and on its way — you’ll find it here in an upcoming update.",
+  "discardBookingTitle": "Discard this booking?",
+  "discardBookingBody": "Nothing has been sent to the hospital yet, so there is nothing to cancel. Your treatment, doctor and slot choices are dropped.",
+  "discardIt": "Discard it",
+  "keepEditing": "Keep editing",
+  "@featureComingSoonTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "@featureComingSoonBody": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  }
+}
